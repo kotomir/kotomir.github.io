@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мир кошек: скачать проект</title>
+  <meta name="description" content="Учебный сайт о кошках из пяти страниц на HTML. Скачайте архив с проектом.">
+  <meta name="theme-color" content="#46505f">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <h1 class="title">Мир кошек</h1>
+
+    <ul class="gallery">
+      <li class="gallery__item gallery__item--main">
+        <a class="gallery__link" href="images/cats.jpg">
+          <img class="gallery__image" src="images/cats.jpg" width="960" height="631" alt="Шесть кошек разных пород и окрасов">
+        </a>
+      </li>
+      <li class="gallery__item">
+        <a class="gallery__link" href="images/mainecoon.jpg">
+          <img class="gallery__image" src="images/mainecoon.jpg" width="500" height="281" alt="Мейн-кун">
+        </a>
+      </li>
+      <li class="gallery__item">
+        <a class="gallery__link" href="images/siamese.jpg">
+          <img class="gallery__image" src="images/siamese.jpg" width="480" height="600" alt="Сиамская кошка с поднятой лапой">
+        </a>
+      </li>
+      <li class="gallery__item">
+        <a class="gallery__link" href="images/sphynx.jpg">
+          <img class="gallery__image" src="images/sphynx.jpg" width="500" height="658" alt="Канадский сфинкс">
+        </a>
+      </li>
+      <li class="gallery__item">
+        <a class="gallery__link" href="images/british.jpg">
+          <img class="gallery__image" src="images/british.jpg" width="500" height="805" alt="Британская кошка">
+        </a>
+      </li>
+    </ul>
+
+    <div class="download">
+      <a class="download__button" href="downloads/koshki.zip" download>Скачать</a>
+      <p class="download__info">ZIP-архив, 509 КБ</p>
+    </div>
+  </main>
+
+  <footer class="credits">
+    <details>
+      <summary class="credits__toggle">Авторы фотографий</summary>
+      <ul class="credits__list">
+        <li><a href="https://commons.wikimedia.org/wiki/File:Cat_poster_1.jpg">Коллаж с кошками</a>: Alvesgaspar, Martin Bahmann, Hisashi, Von.grzanka, Dovenetel, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Female_Maine_Coon.jpg">Мейн-кун</a>: Anjok0314, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG">Сиамская кошка</a>: Meekahoo, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Chat_Sphynx.jpg">Сфинкс</a>: Dmitry Makeev, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Britishblue.jpg">Британская кошка</a>: Prskavka, общественное достояние</li>
+      </ul>
+    </details>
+  </footer>
+
+  <dialog class="viewer" aria-label="Просмотр фотографии">
+    <img class="viewer__image" alt="">
+    <div class="viewer__controls">
+      <button class="viewer__button" type="button" data-action="previous">Назад</button>
+      <button class="viewer__button" type="button" data-action="close">Закрыть</button>
+      <button class="viewer__button" type="button" data-action="next">Вперёд</button>
+    </div>
+  </dialog>
+</body>
+</html>
